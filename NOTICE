@@ -1,0 +1,28 @@
+CMCLauncher for iOS
+===================
+
+This repository contains CMCLauncher for iOS. It is distributed under the
+GNU Affero General Public License, version 3 (see LICENSE).
+
+Upstream attribution
+--------------------
+
+The native layer, the Java layer and the runtime packaging originate from
+PojavLauncher_iOS, which is licensed under the GNU General Public License,
+version 3. Those portions remain subject to GPLv3, and the combined work is
+distributed here under AGPLv3, which is compatible with and stricter than
+GPLv3 (GPLv3 section 13 / AGPLv3 section 13).
+
+Bundled components
+------------------
+
+OpenJDK, Caciocavallo, LWJGL, gl4es, ANGLE, MoltenVK, UnzipKit, AFNetworking,
+fishhook and the LZMA SDK are third-party projects. They are redistributed as
+prebuilt binaries and remain under their own licenses. See the upstream project
+pages for the applicable terms.
+
+Trademarks
+----------
+
+Minecraft is a trademark of Mojang Studios. This project is not affiliated with,
+endorsed by, or sponsored by Mojang Studios or Microsoft.
